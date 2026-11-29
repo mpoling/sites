@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:51:15.748Z",
+  "generatedAt": "2026-11-29T21:14:45.162Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,41 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "gsw-401909302",
-      "teamId": "gsw",
-      "dateISO": "2026-11-14T02:30Z",
-      "isHome": false,
-      "opponentShort": "Spurs",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-      "venue": "Frost Bank Center",
-      "broadcasts": [
-        "Prime Video",
-        "ERADM"
-      ]
-    },
-    {
-      "id": "gt-fb-401858297",
-      "teamId": "gt-fb",
-      "dateISO": "2026-11-14T17:30Z",
-      "isHome": false,
-      "opponentShort": "Clemson",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
-      "venue": "Memorial Stadium (Clemson, SC)",
-      "broadcasts": [
-        "CW"
-      ]
-    },
-    {
-      "id": "psg-w-401885644",
-      "teamId": "psg-w",
-      "dateISO": "2026-11-14T20:00Z",
-      "isHome": false,
-      "opponentShort": "Marseille",
-      "opponentLogo": null,
-      "venue": "Stade Francis-Turcan",
-      "broadcasts": []
-    },
     {
       "id": "sjs-401892718",
       "teamId": "sjs",
