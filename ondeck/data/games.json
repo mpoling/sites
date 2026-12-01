@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:14:45.162Z",
+  "generatedAt": "2026-12-01T03:45:23.090Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,47 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "sjs-401892718",
-      "teamId": "sjs",
-      "dateISO": "2026-11-15T02:00Z",
-      "isHome": false,
-      "opponentShort": "Mammoth",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/uta.png",
-      "venue": "Delta Center",
-      "broadcasts": [
-        "ESPN+",
-        "NBC Sports BA",
-        "Utah 16",
-        "Mammoth+"
-      ]
-    },
-    {
-      "id": "sf49-401873063",
-      "teamId": "sf49",
-      "dateISO": "2026-11-15T21:25Z",
-      "isHome": false,
-      "opponentShort": "Cowboys",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-      "venue": "AT&T Stadium",
-      "broadcasts": [
-        "Fox"
-      ]
-    },
-    {
-      "id": "sjs-401892725",
-      "teamId": "sjs",
-      "dateISO": "2026-11-16T02:00Z",
-      "isHome": true,
-      "opponentShort": "Predators",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png",
-      "venue": "SAP Center at San Jose",
-      "broadcasts": [
-        "ESPN+",
-        "Scripps Sports",
-        "NBC Sports BA"
-      ]
-    },
     {
       "id": "gsw-401910000",
       "teamId": "gsw",
@@ -837,9 +796,7 @@
       "opponentShort": "Columbus",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/183.png",
       "venue": "Nu Stadium",
-      "broadcasts": [
-        "Apple TV"
-      ]
+      "broadcasts": []
     },
     {
       "id": "sje-401933715",
@@ -2017,6 +1974,43 @@
       "broadcasts": [
         "TNT",
         "truTV"
+      ]
+    },
+    {
+      "id": "sjs-401893306",
+      "teamId": "sjs",
+      "dateISO": "2027-02-13T21:00Z",
+      "isHome": true,
+      "opponentShort": "Red Wings",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png",
+      "venue": "SAP Center at San Jose",
+      "broadcasts": [
+        "DSN",
+        "NBC Sports BA"
+      ]
+    },
+    {
+      "id": "gsw-401910566",
+      "teamId": "gsw",
+      "dateISO": "2027-02-14T01:30Z",
+      "isHome": false,
+      "opponentShort": "Knicks",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+      "venue": "Madison Square Garden",
+      "broadcasts": [
+        "ABC"
+      ]
+    },
+    {
+      "id": "juv-401874829",
+      "teamId": "juv",
+      "dateISO": "2027-02-14T20:00Z",
+      "isHome": false,
+      "opponentShort": "Napoli",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+      "venue": "Stadio Diego Armando Maradona",
+      "broadcasts": [
+        "Paramount+"
       ]
     }
   ],
