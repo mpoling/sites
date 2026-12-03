@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:43:40.826Z",
+  "generatedAt": "2026-12-03T15:47:20.991Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,32 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "sjs-401892738",
-      "teamId": "sjs",
-      "dateISO": "2026-11-18T03:00Z",
-      "isHome": true,
-      "opponentShort": "Flames",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
-      "venue": "SAP Center at San Jose",
-      "broadcasts": [
-        "ESPN+",
-        "NBC Sports BA"
-      ]
-    },
-    {
-      "id": "psg-w-401916980",
-      "teamId": "psg-w",
-      "dateISO": "2026-11-18T20:00Z",
-      "isHome": false,
-      "opponentShort": "Chelsea ",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19970.png",
-      "venue": "The Cherry Red Records Stadium",
-      "broadcasts": [
-        "ESPN Deportes",
-        "Paramount+"
-      ]
-    },
     {
       "id": "gsw-401910016",
       "teamId": "gsw",
@@ -762,16 +736,6 @@
       ]
     },
     {
-      "id": "mia-401933720",
-      "teamId": "mia",
-      "dateISO": "2026-12-03T00:30Z",
-      "isHome": true,
-      "opponentShort": "Columbus",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/183.png",
-      "venue": "Nu Stadium",
-      "broadcasts": []
-    },
-    {
       "id": "sje-401933715",
       "teamId": "sje",
       "dateISO": "2026-12-03T03:00Z",
@@ -882,6 +846,18 @@
       "broadcasts": [
         "NBC Sports BA",
         "NHL Net"
+      ]
+    },
+    {
+      "id": "sje-401937447",
+      "teamId": "sje",
+      "dateISO": "2026-12-06T23:30Z",
+      "isHome": false,
+      "opponentShort": "Vancouver",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
+      "venue": "BC Place",
+      "broadcasts": [
+        "Apple TV"
       ]
     },
     {
@@ -2000,6 +1976,30 @@
       "venue": "Stadio Diego Armando Maradona",
       "broadcasts": [
         "Paramount+"
+      ]
+    },
+    {
+      "id": "gsw-401909480",
+      "teamId": "gsw",
+      "dateISO": "2027-02-16T00:30Z",
+      "isHome": true,
+      "opponentShort": "Pacers",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+      "venue": "Chase Center",
+      "broadcasts": [
+        "NBCSN"
+      ]
+    },
+    {
+      "id": "sjs-401893327",
+      "teamId": "sjs",
+      "dateISO": "2027-02-16T00:30Z",
+      "isHome": true,
+      "opponentShort": "Jets",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
+      "venue": "SAP Center at San Jose",
+      "broadcasts": [
+        "NBC Sports BA"
       ]
     }
   ],
