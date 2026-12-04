@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:47:20.991Z",
+  "generatedAt": "2026-12-04T21:26:56.386Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,19 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "gsw-401910016",
-      "teamId": "gsw",
-      "dateISO": "2026-11-19T01:00Z",
-      "isHome": false,
-      "opponentShort": "Mavericks",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-      "venue": "American Airlines Center",
-      "broadcasts": [
-        "KFAA-TV",
-        "MavsTV"
-      ]
-    },
     {
       "id": "gsw-401910019",
       "teamId": "gsw",
