@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:26:56.386Z",
+  "generatedAt": "2026-12-05T21:15:03.174Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,32 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "gsw-401910019",
-      "teamId": "gsw",
-      "dateISO": "2026-11-20T01:00Z",
-      "isHome": false,
-      "opponentShort": "Grizzlies",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-      "venue": "FedExForum",
-      "broadcasts": [
-        "DAZN MEM"
-      ]
-    },
-    {
-      "id": "nfl-primetime-401873066",
-      "teamId": "nfl-primetime",
-      "dateISO": "2026-11-20T01:15Z",
-      "homeShort": "Texans",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-      "awayShort": "Colts",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-      "note": "Thursday Night",
-      "venue": "Reliant Stadium",
-      "broadcasts": [
-        "Prime Video"
-      ]
-    },
     {
       "id": "gt-fb-401858310",
       "teamId": "gt-fb",
@@ -1281,7 +1255,8 @@
       "note": "Monday Night",
       "venue": "Ford Field",
       "broadcasts": [
-        "ESPN"
+        "ESPN",
+        "ABC"
       ]
     },
     {
@@ -1987,6 +1962,19 @@
       "venue": "SAP Center at San Jose",
       "broadcasts": [
         "NBC Sports BA"
+      ]
+    },
+    {
+      "id": "gsw-401910593",
+      "teamId": "gsw",
+      "dateISO": "2027-02-18T03:00Z",
+      "isHome": true,
+      "opponentShort": "Pelicans",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+      "venue": "Chase Center",
+      "broadcasts": [
+        "GCSEN",
+        "Pelicans.com"
       ]
     }
   ],
