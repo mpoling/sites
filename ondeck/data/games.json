@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:15:03.174Z",
+  "generatedAt": "2026-12-06T21:14:10.356Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,40 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "gt-fb-401858310",
-      "teamId": "gt-fb",
-      "dateISO": "2026-11-21T17:00Z",
-      "isHome": true,
-      "opponentShort": "Wake Forest",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-      "venue": "Bobby Dodd Stadium",
-      "broadcasts": [
-        "ESPN"
-      ]
-    },
-    {
-      "id": "psg-w-401885692",
-      "teamId": "psg-w",
-      "dateISO": "2026-11-21T20:00Z",
-      "isHome": true,
-      "opponentShort": "Saint-Malo",
-      "opponentLogo": null,
-      "venue": "Training Center Paris Saint Germain Terrain 5",
-      "broadcasts": []
-    },
-    {
-      "id": "mia-401933739",
-      "teamId": "mia",
-      "dateISO": "2026-11-21T23:00Z",
-      "isHome": true,
-      "opponentShort": "Columbus",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/183.png",
-      "venue": "Nu Stadium",
-      "broadcasts": [
-        "Apple TV"
-      ]
-    },
     {
       "id": "sjs-401892767",
       "teamId": "sjs",
@@ -1976,6 +1942,26 @@
         "GCSEN",
         "Pelicans.com"
       ]
+    },
+    {
+      "id": "atl-401917886",
+      "teamId": "atl",
+      "dateISO": "2027-02-19T18:05Z",
+      "isHome": false,
+      "opponentShort": "Orioles",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/bal.png",
+      "venue": "Ed Smith Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401917881",
+      "teamId": "sfg",
+      "dateISO": "2027-02-19T20:05Z",
+      "isHome": true,
+      "opponentShort": "Diamondbacks",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/ari.png",
+      "venue": "Scottsdale Stadium",
+      "broadcasts": []
     }
   ],
   "errors": [],
