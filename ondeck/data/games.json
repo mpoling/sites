@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:59:54.141Z",
+  "generatedAt": "2026-12-10T04:01:49.610Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,47 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "nfl-primetime-401873078",
-      "teamId": "nfl-primetime",
-      "dateISO": "2026-11-24T01:15Z",
-      "homeShort": "Commanders",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-      "awayShort": "Bengals",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-      "note": "Monday Night",
-      "venue": "Northwest Stadium",
-      "broadcasts": [
-        "ESPN"
-      ]
-    },
-    {
-      "id": "sjs-401892779",
-      "teamId": "sjs",
-      "dateISO": "2026-11-24T03:00Z",
-      "isHome": true,
-      "opponentShort": "Wild",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
-      "venue": "SAP Center at San Jose",
-      "broadcasts": [
-        "ESPN+",
-        "NBC Sports BA",
-        "MINNHL"
-      ]
-    },
-    {
-      "id": "sje-401933738",
-      "teamId": "sje",
-      "dateISO": "2026-11-25T03:00Z",
-      "isHome": true,
-      "opponentShort": "Houston",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png",
-      "venue": "PayPal Park",
-      "broadcasts": [
-        "FS1",
-        "Apple TV"
-      ]
-    },
     {
       "id": "gsw-401909324",
       "teamId": "gsw",
@@ -1433,11 +1392,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/pan.png",
       "venue": "Dignity Health Sports Park",
       "broadcasts": [
-        "TNT",
-        "truTV",
-        "HBO Max",
-        "Universo",
-        "Peacock"
+        "TNT"
       ]
     },
     {
@@ -2025,6 +1980,46 @@
         "NBC Sports BA",
         "Scripps Sports"
       ]
+    },
+    {
+      "id": "atl-401916499",
+      "teamId": "atl",
+      "dateISO": "2027-02-22T18:05Z",
+      "isHome": true,
+      "opponentShort": "Rays",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/tb.png",
+      "venue": "CoolToday Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916507",
+      "teamId": "sfg",
+      "dateISO": "2027-02-22T20:10Z",
+      "isHome": false,
+      "opponentShort": "Padres",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/sd.png",
+      "venue": "Peoria Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "atl-401916509",
+      "teamId": "atl",
+      "dateISO": "2027-02-23T18:05Z",
+      "isHome": false,
+      "opponentShort": "Pirates",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/pit.png",
+      "venue": "LECOM Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916517",
+      "teamId": "sfg",
+      "dateISO": "2027-02-23T20:05Z",
+      "isHome": true,
+      "opponentShort": "Angels",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/laa.png",
+      "venue": "Scottsdale Stadium",
+      "broadcasts": []
     }
   ],
   "errors": [],
