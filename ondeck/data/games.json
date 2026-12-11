@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:01:49.610Z",
+  "generatedAt": "2026-12-11T06:31:29.991Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,32 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "gsw-401909324",
-      "teamId": "gsw",
-      "dateISO": "2026-11-26T03:00Z",
-      "isHome": true,
-      "opponentShort": "Kings",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
-      "venue": "Chase Center",
-      "broadcasts": []
-    },
-    {
-      "id": "sjs-401892793",
-      "teamId": "sjs",
-      "dateISO": "2026-11-26T03:00Z",
-      "isHome": false,
-      "opponentShort": "Ducks",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png",
-      "venue": "Honda Center",
-      "broadcasts": [
-        "ESPN+",
-        "NBC Sports BA",
-        "KCOP",
-        "Prime Video (Local)",
-        "Fox 11 Plus"
-      ]
-    },
     {
       "id": "nfl-primetime-401873082",
       "teamId": "nfl-primetime",
@@ -2018,6 +1992,39 @@
       "isHome": true,
       "opponentShort": "Angels",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/laa.png",
+      "venue": "Scottsdale Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "sjs-401893383",
+      "teamId": "sjs",
+      "dateISO": "2027-02-24T00:00Z",
+      "isHome": false,
+      "opponentShort": "Lightning",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png",
+      "venue": "Benchmark International Arena",
+      "broadcasts": [
+        "NBC Sports BA",
+        "The Spot - MTN"
+      ]
+    },
+    {
+      "id": "atl-401916526",
+      "teamId": "atl",
+      "dateISO": "2027-02-24T18:05Z",
+      "isHome": true,
+      "opponentShort": "Yankees",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/nyy.png",
+      "venue": "CoolToday Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916532",
+      "teamId": "sfg",
+      "dateISO": "2027-02-24T20:05Z",
+      "isHome": true,
+      "opponentShort": "Athletics",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/ath.png",
       "venue": "Scottsdale Stadium",
       "broadcasts": []
     }
