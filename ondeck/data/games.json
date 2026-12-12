@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:31:29.991Z",
+  "generatedAt": "2026-12-12T06:28:50.130Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,34 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "nfl-primetime-401873082",
-      "teamId": "nfl-primetime",
-      "dateISO": "2026-11-27T01:20Z",
-      "homeShort": "Bills",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-      "awayShort": "Chiefs",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-      "note": "Thursday Night",
-      "venue": "Highmark Stadium",
-      "broadcasts": [
-        "NBC"
-      ]
-    },
-    {
-      "id": "sjs-401892805",
-      "teamId": "sjs",
-      "dateISO": "2026-11-27T21:00Z",
-      "isHome": true,
-      "opponentShort": "Golden Knights",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png",
-      "venue": "SAP Center at San Jose",
-      "broadcasts": [
-        "ESPN+",
-        "NBC Sports BA",
-        "Scripps Sports"
-      ]
-    },
     {
       "id": "mia-401933727",
       "teamId": "mia",
@@ -905,12 +877,14 @@
     {
       "id": "gsw-401910139",
       "teamId": "gsw",
-      "dateISO": "2026-12-19T00:30Z",
+      "dateISO": "2026-12-19T00:00Z",
       "isHome": false,
       "opponentShort": "Raptors",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
       "venue": "Scotiabank Arena",
-      "broadcasts": []
+      "broadcasts": [
+        "Prime Video"
+      ]
     },
     {
       "id": "psg-w-401885594",
@@ -2027,6 +2001,26 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/ath.png",
       "venue": "Scottsdale Stadium",
       "broadcasts": []
+    },
+    {
+      "id": "atl-401916539",
+      "teamId": "atl",
+      "dateISO": "2027-02-25T18:05Z",
+      "isHome": false,
+      "opponentShort": "Tigers",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/det.png",
+      "venue": "Publix Field at Joker Marchant Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916552",
+      "teamId": "sfg",
+      "dateISO": "2027-02-25T20:05Z",
+      "isHome": false,
+      "opponentShort": "Dodgers",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/lad.png",
+      "venue": "Camelback Ranch - Glendale",
+      "broadcasts": []
     }
   ],
   "errors": [],
@@ -2037,7 +2031,7 @@
     },
     {
       "team": "Women's WC",
-      "notice": "No fixtures in the window — ESPN knows FIFA Women's World Cup (latest season 2023) but has nothing scheduled between now and +75 days."
+      "notice": "No fixtures in the window — ESPN knows FIFA Women's World Cup (latest season 2027) but has nothing scheduled between now and +75 days."
     }
   ]
 }
