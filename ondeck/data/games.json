@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:28:50.130Z",
+  "generatedAt": "2026-12-13T05:09:36.050Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -344,68 +344,6 @@
   ],
   "games": [
     {
-      "id": "mia-401933727",
-      "teamId": "mia",
-      "dateISO": "2026-11-28T01:00Z",
-      "isHome": false,
-      "opponentShort": "Columbus",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/183.png",
-      "venue": "ScottsMiracle-Gro Field",
-      "broadcasts": [
-        "FS1",
-        "Apple TV"
-      ]
-    },
-    {
-      "id": "uswnt-401870040",
-      "teamId": "uswnt",
-      "dateISO": "2026-11-28T01:30Z",
-      "isHome": true,
-      "opponentShort": "El Salvador",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/slv.png",
-      "venue": "Texas Health Mansfield Stadium",
-      "broadcasts": [
-        "Paramount+"
-      ]
-    },
-    {
-      "id": "gsw-401909336",
-      "teamId": "gsw",
-      "dateISO": "2026-11-28T02:30Z",
-      "isHome": false,
-      "opponentShort": "Trail Blazers",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-      "venue": "Moda Center",
-      "broadcasts": [
-        "KUNP 16",
-        "BlazerVision"
-      ]
-    },
-    {
-      "id": "sje-401933724",
-      "teamId": "sje",
-      "dateISO": "2026-11-28T19:30Z",
-      "isHome": false,
-      "opponentShort": "Houston",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png",
-      "venue": "Shell Energy Stadium",
-      "broadcasts": [
-        "Apple TV"
-      ]
-    },
-    {
-      "id": "gt-fb-401856760",
-      "teamId": "gt-fb",
-      "dateISO": "2026-11-28T20:30Z",
-      "isHome": false,
-      "opponentShort": "Georgia",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-      "venue": "Sanford Stadium",
-      "broadcasts": [
-        "ABC"
-      ]
-    },
-    {
       "id": "sjs-401892820",
       "teamId": "sjs",
       "dateISO": "2026-11-29T02:00Z",
@@ -743,7 +681,7 @@
       "dateISO": "2026-12-12T17:00Z",
       "isHome": false,
       "opponentShort": "Toulouse",
-      "opponentLogo": "",
+      "opponentLogo": null,
       "venue": "Stadium Municipal de Toulouse",
       "broadcasts": []
     },
@@ -2020,6 +1958,51 @@
       "opponentShort": "Dodgers",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/lad.png",
       "venue": "Camelback Ranch - Glendale",
+      "broadcasts": []
+    },
+    {
+      "id": "sjs-401893397",
+      "teamId": "sjs",
+      "dateISO": "2027-02-26T00:00Z",
+      "isHome": false,
+      "opponentShort": "Hurricanes",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
+      "venue": "Lenovo Center",
+      "broadcasts": [
+        "NBC Sports BA",
+        "CARNHL"
+      ]
+    },
+    {
+      "id": "gsw-401910608",
+      "teamId": "gsw",
+      "dateISO": "2027-02-26T03:00Z",
+      "isHome": true,
+      "opponentShort": "Mavericks",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "venue": "Chase Center",
+      "broadcasts": [
+        "Prime Video"
+      ]
+    },
+    {
+      "id": "atl-401916561",
+      "teamId": "atl",
+      "dateISO": "2027-02-26T18:05Z",
+      "isHome": true,
+      "opponentShort": "Rays",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/tb.png",
+      "venue": "CoolToday Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916564",
+      "teamId": "sfg",
+      "dateISO": "2027-02-26T20:05Z",
+      "isHome": true,
+      "opponentShort": "Guardians",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/cle.png",
+      "venue": "Scottsdale Stadium",
       "broadcasts": []
     }
   ],
