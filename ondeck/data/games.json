@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:20:03.327Z",
+  "generatedAt": "2026-12-15T10:44:09.763Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,32 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "gsw-401910059",
-      "teamId": "gsw",
-      "dateISO": "2026-11-30T01:30Z",
-      "isHome": true,
-      "opponentShort": "Clippers",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-      "venue": "Chase Center",
-      "broadcasts": [
-        "ClipperVision"
-      ]
-    },
-    {
-      "id": "nfl-primetime-401873094",
-      "teamId": "nfl-primetime",
-      "dateISO": "2026-12-01T01:15Z",
-      "homeShort": "Buccaneers",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-      "awayShort": "Panthers",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-      "note": "Monday Night",
-      "venue": "Raymond James Stadium",
-      "broadcasts": [
-        "ESPN"
-      ]
-    },
     {
       "id": "engw-401916358",
       "teamId": "engw",
@@ -1998,6 +1972,75 @@
       "broadcasts": [
         "Apple TV"
       ]
+    },
+    {
+      "id": "sjs-401893414",
+      "teamId": "sjs",
+      "dateISO": "2027-02-28T00:00Z",
+      "isHome": false,
+      "opponentShort": "Flyers",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png",
+      "venue": "Xfinity Mobile Arena",
+      "broadcasts": [
+        "NBC Sports BA",
+        "NBC Sports Phil"
+      ]
+    },
+    {
+      "id": "sje-401932530",
+      "teamId": "sje",
+      "dateISO": "2027-02-28T01:00Z",
+      "isHome": true,
+      "opponentShort": "Houston",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png",
+      "venue": null,
+      "broadcasts": [
+        "Apple TV"
+      ]
+    },
+    {
+      "id": "atl-401916592",
+      "teamId": "atl",
+      "dateISO": "2027-02-28T18:05Z",
+      "isHome": true,
+      "opponentShort": "Blue Jays",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/tor.png",
+      "venue": "CoolToday Park",
+      "broadcasts": []
+    },
+    {
+      "id": "uswnt-401937556",
+      "teamId": "uswnt",
+      "dateISO": "2027-02-28T19:00Z",
+      "isHome": true,
+      "opponentShort": "Canada ",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/can.png",
+      "venue": "Inter&Co Stadium",
+      "broadcasts": [
+        "TBS"
+      ]
+    },
+    {
+      "id": "juv-401875088",
+      "teamId": "juv",
+      "dateISO": "2027-02-28T20:00Z",
+      "isHome": false,
+      "opponentShort": "Monza",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+      "venue": "U-Power Stadium",
+      "broadcasts": [
+        "Paramount+"
+      ]
+    },
+    {
+      "id": "sfg-401916597",
+      "teamId": "sfg",
+      "dateISO": "2027-02-28T20:05Z",
+      "isHome": true,
+      "opponentShort": "Reds",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/cin.png",
+      "venue": "Scottsdale Stadium",
+      "broadcasts": []
     }
   ],
   "errors": [],
