@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:44:09.763Z",
+  "generatedAt": "2026-12-16T06:27:23.619Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,16 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "engw-401916358",
-      "teamId": "engw",
-      "dateISO": "2026-12-01T17:00Z",
-      "isHome": false,
-      "opponentShort": "Ukraine",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png",
-      "venue": "Pinatar Arena",
-      "broadcasts": []
-    },
     {
       "id": "sjs-401892832",
       "teamId": "sjs",
@@ -1302,7 +1292,7 @@
     {
       "id": "juv-401875059",
       "teamId": "juv",
-      "dateISO": "2027-01-17T20:00Z",
+      "dateISO": "2027-01-17T19:45Z",
       "isHome": true,
       "opponentShort": "Genoa",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
@@ -1395,7 +1385,7 @@
     {
       "id": "juv-401875012",
       "teamId": "juv",
-      "dateISO": "2027-01-24T20:00Z",
+      "dateISO": "2027-01-24T19:45Z",
       "isHome": true,
       "opponentShort": "Cagliari",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
@@ -1623,6 +1613,18 @@
       ]
     },
     {
+      "id": "bay-fc-401943838",
+      "teamId": "bay-fc",
+      "dateISO": "2027-02-14T02:00Z",
+      "isHome": true,
+      "opponentShort": "Chicago",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/15360.png",
+      "venue": "PayPal Park",
+      "broadcasts": [
+        "NWSL+"
+      ]
+    },
+    {
       "id": "juv-401874829",
       "teamId": "juv",
       "dateISO": "2027-02-14T20:00Z",
@@ -1756,6 +1758,18 @@
       "venue": null,
       "broadcasts": [
         "Apple TV"
+      ]
+    },
+    {
+      "id": "bay-fc-401943834",
+      "teamId": "bay-fc",
+      "dateISO": "2027-02-21T02:00Z",
+      "isHome": true,
+      "opponentShort": "Denver",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131563.png",
+      "venue": "PayPal Park",
+      "broadcasts": [
+        "NWSL+"
       ]
     },
     {
