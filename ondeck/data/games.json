@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:39:16.460Z",
+  "generatedAt": "2026-12-17T18:19:28.112Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,45 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "sjs-401892832",
-      "teamId": "sjs",
-      "dateISO": "2026-12-02T00:30Z",
-      "isHome": false,
-      "opponentShort": "Devils",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
-      "venue": "Prudential Center",
-      "broadcasts": [
-        "Disney+",
-        "ESPN+",
-        "Hulu"
-      ]
-    },
-    {
-      "id": "uswnt-401917924",
-      "teamId": "uswnt",
-      "dateISO": "2026-12-02T01:30Z",
-      "isHome": true,
-      "opponentShort": "Jamaica",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/jam.png",
-      "venue": "Texas Health Mansfield Stadium",
-      "broadcasts": [
-        "Paramount+"
-      ]
-    },
-    {
-      "id": "gsw-401910075",
-      "teamId": "gsw",
-      "dateISO": "2026-12-02T03:00Z",
-      "isHome": true,
-      "opponentShort": "Jazz",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
-      "venue": "Chase Center",
-      "broadcasts": [
-        "KJZZ-TV",
-        "Jazz+"
-      ]
-    },
     {
       "id": "sje-401933715",
       "teamId": "sje",
@@ -2054,6 +2015,58 @@
       "opponentShort": "Reds",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/cin.png",
       "venue": "Scottsdale Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "gsw-401910635",
+      "teamId": "gsw",
+      "dateISO": "2027-03-02T01:30Z",
+      "isHome": false,
+      "opponentShort": "Rockets",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+      "venue": "Toyota Center (Houston)",
+      "broadcasts": []
+    },
+    {
+      "id": "sjs-401893433",
+      "teamId": "sjs",
+      "dateISO": "2027-03-02T03:00Z",
+      "isHome": true,
+      "opponentShort": "Canadiens",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png",
+      "venue": "SAP Center at San Jose",
+      "broadcasts": [
+        "NBC Sports BA"
+      ]
+    },
+    {
+      "id": "engw-401934302",
+      "teamId": "engw",
+      "dateISO": "2027-03-02T20:00Z",
+      "isHome": false,
+      "opponentShort": "Portugal",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
+      "venue": null,
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916622",
+      "teamId": "sfg",
+      "dateISO": "2027-03-02T20:10Z",
+      "isHome": false,
+      "opponentShort": "Mariners",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/sea.png",
+      "venue": "Peoria Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "atl-401916616",
+      "teamId": "atl",
+      "dateISO": "2027-03-02T23:05Z",
+      "isHome": true,
+      "opponentShort": "Mets",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/nym.png",
+      "venue": "CoolToday Park",
       "broadcasts": []
     }
   ],
