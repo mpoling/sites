@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:19:28.112Z",
+  "generatedAt": "2026-12-18T18:02:50.635Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,18 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "sje-401933715",
-      "teamId": "sje",
-      "dateISO": "2026-12-03T03:00Z",
-      "isHome": true,
-      "opponentShort": "Houston",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png",
-      "venue": "PayPal Park",
-      "broadcasts": [
-        "Apple TV"
-      ]
-    },
     {
       "id": "sjs-401892846",
       "teamId": "sjs",
@@ -1456,6 +1444,16 @@
       ]
     },
     {
+      "id": "psg-w-401945489",
+      "teamId": "psg-w",
+      "dateISO": "2027-02-03T20:00Z",
+      "isHome": true,
+      "opponentShort": "Arsenal",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19973.png",
+      "venue": null,
+      "broadcasts": []
+    },
+    {
       "id": "gsw-401910487",
       "teamId": "gsw",
       "dateISO": "2027-02-04T03:30Z",
@@ -1521,6 +1519,16 @@
       "opponentShort": "Bulls",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
       "venue": "United Center",
+      "broadcasts": []
+    },
+    {
+      "id": "psg-w-401945508",
+      "teamId": "psg-w",
+      "dateISO": "2027-02-10T20:00Z",
+      "isHome": false,
+      "opponentShort": "Arsenal",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19973.png",
+      "venue": null,
       "broadcasts": []
     },
     {
@@ -2067,6 +2075,29 @@
       "opponentShort": "Mets",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/nym.png",
       "venue": "CoolToday Park",
+      "broadcasts": []
+    },
+    {
+      "id": "gsw-401910642",
+      "teamId": "gsw",
+      "dateISO": "2027-03-03T01:00Z",
+      "isHome": false,
+      "opponentShort": "Mavericks",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "venue": "American Airlines Center",
+      "broadcasts": [
+        "KFAA-TV",
+        "MavsTV"
+      ]
+    },
+    {
+      "id": "atl-401916623",
+      "teamId": "atl",
+      "dateISO": "2027-03-03T18:05Z",
+      "isHome": false,
+      "opponentShort": "Pirates",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/pit.png",
+      "venue": "LECOM Park",
       "broadcasts": []
     }
   ],
