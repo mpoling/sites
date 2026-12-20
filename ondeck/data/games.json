@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:32:34.712Z",
+  "generatedAt": "2026-12-20T17:41:36.875Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -344,42 +344,6 @@
   ],
   "games": [
     {
-      "id": "sjs-401892855",
-      "teamId": "sjs",
-      "dateISO": "2026-12-05T00:00Z",
-      "isHome": false,
-      "opponentShort": "Islanders",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
-      "venue": "UBS Arena",
-      "broadcasts": [
-        "ESPN+",
-        "NBC Sports BA",
-        "MSGSN"
-      ]
-    },
-    {
-      "id": "engw-401916355",
-      "teamId": "engw",
-      "dateISO": "2026-12-05T17:30Z",
-      "isHome": true,
-      "opponentShort": "Ukraine",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png",
-      "venue": "Wembley Stadium",
-      "broadcasts": []
-    },
-    {
-      "id": "uswnt-401917923",
-      "teamId": "uswnt",
-      "dateISO": "2026-12-05T20:00Z",
-      "isHome": true,
-      "opponentShort": "Mexico",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
-      "venue": "Shell Energy Stadium",
-      "broadcasts": [
-        "Paramount+"
-      ]
-    },
-    {
       "id": "juv-401875006",
       "teamId": "juv",
       "dateISO": "2026-12-06T17:00Z",
@@ -677,7 +641,7 @@
       "dateISO": "2026-12-19T17:00Z",
       "isHome": false,
       "opponentShort": "Strasbourg",
-      "opponentLogo": "",
+      "opponentLogo": null,
       "venue": "Stade de la Meinau",
       "broadcasts": []
     },
@@ -2141,6 +2105,36 @@
       "opponentShort": "Brewers",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/mil.png",
       "venue": "Scottsdale Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "gsw-401910659",
+      "teamId": "gsw",
+      "dateISO": "2027-03-05T03:00Z",
+      "isHome": true,
+      "opponentShort": "Wizards",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+      "venue": "Chase Center",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916664",
+      "teamId": "sfg",
+      "dateISO": "2027-03-05T05:00Z",
+      "isHome": false,
+      "opponentShort": "Guardians",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/cle.png",
+      "venue": "Goodyear Ballpark",
+      "broadcasts": []
+    },
+    {
+      "id": "atl-401916650",
+      "teamId": "atl",
+      "dateISO": "2027-03-05T18:10Z",
+      "isHome": false,
+      "opponentShort": "Mets",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/nym.png",
+      "venue": "Clover Park",
       "broadcasts": []
     }
   ],
