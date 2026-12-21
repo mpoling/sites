@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:41:36.875Z",
+  "generatedAt": "2026-12-21T21:37:50.331Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,55 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "juv-401875006",
-      "teamId": "juv",
-      "dateISO": "2026-12-06T17:00Z",
-      "isHome": true,
-      "opponentShort": "Udinese",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-      "venue": "Allianz Stadium",
-      "broadcasts": [
-        "Paramount+"
-      ]
-    },
-    {
-      "id": "sf49-401873095",
-      "teamId": "sf49",
-      "dateISO": "2026-12-06T18:00Z",
-      "isHome": false,
-      "opponentShort": "Giants",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-      "venue": "MetLife Stadium",
-      "broadcasts": [
-        "Fox"
-      ]
-    },
-    {
-      "id": "sjs-401892871",
-      "teamId": "sjs",
-      "dateISO": "2026-12-06T20:00Z",
-      "isHome": false,
-      "opponentShort": "Penguins",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png",
-      "venue": "PPG Paints Arena",
-      "broadcasts": [
-        "NBC Sports BA",
-        "NHL Net"
-      ]
-    },
-    {
-      "id": "sje-401937447",
-      "teamId": "sje",
-      "dateISO": "2026-12-06T23:30Z",
-      "isHome": false,
-      "opponentShort": "Vancouver",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
-      "venue": "BC Place",
-      "broadcasts": [
-        "Apple TV"
-      ]
-    },
     {
       "id": "gsw-401937106",
       "teamId": "gsw",
@@ -1085,6 +1036,16 @@
       ]
     },
     {
+      "id": "gsw-401910326",
+      "teamId": "gsw",
+      "dateISO": "2027-01-13T03:00Z",
+      "isHome": true,
+      "opponentShort": "Kings",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+      "venue": "Chase Center",
+      "broadcasts": []
+    },
+    {
       "id": "uswnt-401934658",
       "teamId": "uswnt",
       "dateISO": "2027-01-13T03:00Z",
@@ -1094,18 +1055,6 @@
       "venue": "Dignity Health Sports Park",
       "broadcasts": [
         "TNT"
-      ]
-    },
-    {
-      "id": "gsw-401910326",
-      "teamId": "gsw",
-      "dateISO": "2027-01-13T04:00Z",
-      "isHome": true,
-      "opponentShort": "Kings",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
-      "venue": "Chase Center",
-      "broadcasts": [
-        "NBC"
       ]
     },
     {
@@ -1252,7 +1201,7 @@
     {
       "id": "psg-w-401885588",
       "teamId": "psg-w",
-      "dateISO": "2027-01-23T17:00Z",
+      "dateISO": "2027-01-23T12:30Z",
       "isHome": false,
       "opponentShort": "Nantes",
       "opponentLogo": "",
@@ -2136,6 +2085,73 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/nym.png",
       "venue": "Clover Park",
       "broadcasts": []
+    },
+    {
+      "id": "sjs-401893461",
+      "teamId": "sjs",
+      "dateISO": "2027-03-06T03:00Z",
+      "isHome": true,
+      "opponentShort": "Avalanche",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
+      "venue": "SAP Center at San Jose",
+      "broadcasts": [
+        "NBC Sports BA",
+        "Altitude Sports"
+      ]
+    },
+    {
+      "id": "engw-401934301",
+      "teamId": "engw",
+      "dateISO": "2027-03-06T12:30Z",
+      "isHome": true,
+      "opponentShort": "France",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+      "venue": "Wembley Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "atl-401916666",
+      "teamId": "atl",
+      "dateISO": "2027-03-06T18:05Z",
+      "isHome": true,
+      "opponentShort": "Red Sox",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/bos.png",
+      "venue": "CoolToday Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916674",
+      "teamId": "sfg",
+      "dateISO": "2027-03-06T20:05Z",
+      "isHome": true,
+      "opponentShort": "Angels",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/laa.png",
+      "venue": "Scottsdale Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "uswnt-401937552",
+      "teamId": "uswnt",
+      "dateISO": "2027-03-06T20:30Z",
+      "isHome": true,
+      "opponentShort": "Japan",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
+      "venue": "Sports Illustrated Stadium",
+      "broadcasts": [
+        "TBS"
+      ]
+    },
+    {
+      "id": "mia-401932513",
+      "teamId": "mia",
+      "dateISO": "2027-03-06T23:00Z",
+      "isHome": true,
+      "opponentShort": "Nashville",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18986.png",
+      "venue": null,
+      "broadcasts": [
+        "Apple TV"
+      ]
     }
   ],
   "errors": [],
