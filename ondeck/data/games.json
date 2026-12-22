@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:37:50.331Z",
+  "generatedAt": "2026-12-22T19:52:42.740Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -893,13 +893,13 @@
     {
       "id": "sf49-401873170",
       "teamId": "sf49",
-      "dateISO": "2027-01-04T01:20Z",
+      "dateISO": "2027-01-03T21:25Z",
       "isHome": true,
       "opponentShort": "Eagles",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
       "venue": "Levi's Stadium",
       "broadcasts": [
-        "NBC"
+        "Fox"
       ]
     },
     {
@@ -1351,7 +1351,7 @@
       "isHome": true,
       "opponentShort": "Arsenal",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19973.png",
-      "venue": null,
+      "venue": "Parc des Princes",
       "broadcasts": []
     },
     {
@@ -1442,7 +1442,7 @@
       "isHome": false,
       "opponentShort": "Arsenal",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19973.png",
-      "venue": null,
+      "venue": "Meadow Park",
       "broadcasts": []
     },
     {
@@ -2152,6 +2152,73 @@
       "broadcasts": [
         "Apple TV"
       ]
+    },
+    {
+      "id": "sjs-401893470",
+      "teamId": "sjs",
+      "dateISO": "2027-03-07T03:00Z",
+      "isHome": true,
+      "opponentShort": "Lightning",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png",
+      "venue": "SAP Center at San Jose",
+      "broadcasts": [
+        "NBC Sports BA",
+        "The Spot - MTN"
+      ]
+    },
+    {
+      "id": "sje-401932507",
+      "teamId": "sje",
+      "dateISO": "2027-03-07T03:00Z",
+      "isHome": false,
+      "opponentShort": "LA Galaxy",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/187.png",
+      "venue": null,
+      "broadcasts": [
+        "Apple TV"
+      ]
+    },
+    {
+      "id": "atl-401916687",
+      "teamId": "atl",
+      "dateISO": "2027-03-07T18:05Z",
+      "isHome": true,
+      "opponentShort": "Rays",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/tb.png",
+      "venue": "CoolToday Park",
+      "broadcasts": []
+    },
+    {
+      "id": "juv-401874834",
+      "teamId": "juv",
+      "dateISO": "2027-03-07T20:00Z",
+      "isHome": true,
+      "opponentShort": "AS Roma",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "venue": "Allianz Stadium",
+      "broadcasts": [
+        "Paramount+"
+      ]
+    },
+    {
+      "id": "sfg-401916691",
+      "teamId": "sfg",
+      "dateISO": "2027-03-07T20:05Z",
+      "isHome": true,
+      "opponentShort": "White Sox",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/chw.png",
+      "venue": "Scottsdale Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916696",
+      "teamId": "sfg",
+      "dateISO": "2027-03-07T20:05Z",
+      "isHome": false,
+      "opponentShort": "Royals",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/kc.png",
+      "venue": "Surprise Stadium",
+      "broadcasts": []
     }
   ],
   "errors": [],
