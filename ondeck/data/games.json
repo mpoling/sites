@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:52:42.740Z",
+  "generatedAt": "2026-12-23T19:32:12.929Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,34 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "gsw-401937106",
-      "teamId": "gsw",
-      "dateISO": "2026-12-08T01:00Z",
-      "isHome": false,
-      "opponentShort": "Pelicans",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-      "venue": "Smoothie King Center",
-      "broadcasts": [
-        "GCSEN",
-        "Pelicans.com"
-      ]
-    },
-    {
-      "id": "nfl-primetime-401873108",
-      "teamId": "nfl-primetime",
-      "dateISO": "2026-12-08T01:15Z",
-      "homeShort": "Seahawks",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-      "awayShort": "Cowboys",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-      "note": "Monday Night",
-      "venue": "Lumen Field",
-      "broadcasts": [
-        "ESPN",
-        "ABC"
-      ]
-    },
     {
       "id": "sjs-401892890",
       "teamId": "sjs",
@@ -1077,9 +1049,7 @@
       "opponentShort": "Hornets",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
       "venue": "Chase Center",
-      "broadcasts": [
-        "DAZN CHA"
-      ]
+      "broadcasts": []
     },
     {
       "id": "sjs-401893142",
@@ -1362,9 +1332,7 @@
       "opponentShort": "Hornets",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
       "venue": "Spectrum Center",
-      "broadcasts": [
-        "DAZN CHA"
-      ]
+      "broadcasts": []
     },
     {
       "id": "psg-w-401885584",
@@ -2218,6 +2186,38 @@
       "opponentShort": "Royals",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/kc.png",
       "venue": "Surprise Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "gsw-401910679",
+      "teamId": "gsw",
+      "dateISO": "2027-03-08T03:00Z",
+      "isHome": true,
+      "opponentShort": "Rockets",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+      "venue": "Chase Center",
+      "broadcasts": [
+        "NBC"
+      ]
+    },
+    {
+      "id": "atl-401916698",
+      "teamId": "atl",
+      "dateISO": "2027-03-08T18:05Z",
+      "isHome": false,
+      "opponentShort": "Twins",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/min.png",
+      "venue": "Lee Health Sports Complex",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916710",
+      "teamId": "sfg",
+      "dateISO": "2027-03-08T20:05Z",
+      "isHome": false,
+      "opponentShort": "Cubs",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/chc.png",
+      "venue": "Sloan Park",
       "broadcasts": []
     }
   ],
