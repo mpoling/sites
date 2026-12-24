@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:32:12.929Z",
+  "generatedAt": "2026-12-24T19:28:47.311Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,21 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "sjs-401892890",
-      "teamId": "sjs",
-      "dateISO": "2026-12-09T03:00Z",
-      "isHome": true,
-      "opponentShort": "Kraken",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png",
-      "venue": "SAP Center at San Jose",
-      "broadcasts": [
-        "ESPN+",
-        "NBC Sports BA",
-        "KONG",
-        "Prime Video (Local)"
-      ]
-    },
     {
       "id": "sjs-401892893",
       "teamId": "sjs",
@@ -2218,6 +2203,26 @@
       "opponentShort": "Cubs",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/chc.png",
       "venue": "Sloan Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916723",
+      "teamId": "sfg",
+      "dateISO": "2027-03-09T05:00Z",
+      "isHome": false,
+      "opponentShort": "Rockies",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/col.png",
+      "venue": "Salt River Fields at Talking Stick",
+      "broadcasts": []
+    },
+    {
+      "id": "atl-401916713",
+      "teamId": "atl",
+      "dateISO": "2027-03-09T18:05Z",
+      "isHome": true,
+      "opponentShort": "Tigers",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/det.png",
+      "venue": "CoolToday Park",
       "broadcasts": []
     }
   ],
