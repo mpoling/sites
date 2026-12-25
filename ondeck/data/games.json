@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:28:47.311Z",
+  "generatedAt": "2026-12-25T19:15:52.223Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,19 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "sjs-401892893",
-      "teamId": "sjs",
-      "dateISO": "2026-12-10T02:30Z",
-      "isHome": false,
-      "opponentShort": "Kings",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
-      "venue": "crypto.com Arena",
-      "broadcasts": [
-        "TNT",
-        "truTV"
-      ]
-    },
     {
       "id": "nfl-primetime-401873109",
       "teamId": "nfl-primetime",
@@ -2223,6 +2210,52 @@
       "opponentShort": "Tigers",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/det.png",
       "venue": "CoolToday Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sjs-401893494",
+      "teamId": "sjs",
+      "dateISO": "2027-03-10T03:30Z",
+      "isHome": false,
+      "opponentShort": "Golden Knights",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png",
+      "venue": "T-Mobile Arena",
+      "broadcasts": [
+        "Disney+",
+        "ESPN+",
+        "Hulu"
+      ]
+    },
+    {
+      "id": "gsw-401910695",
+      "teamId": "gsw",
+      "dateISO": "2027-03-10T04:00Z",
+      "isHome": true,
+      "opponentShort": "Trail Blazers",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+      "venue": "Chase Center",
+      "broadcasts": [
+        "NBC"
+      ]
+    },
+    {
+      "id": "atl-401916724",
+      "teamId": "atl",
+      "dateISO": "2027-03-10T05:00Z",
+      "isHome": false,
+      "opponentShort": "Red Sox",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/bos.png",
+      "venue": "JetBlue Park at Fenway South",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916736",
+      "teamId": "sfg",
+      "dateISO": "2027-03-10T20:05Z",
+      "isHome": true,
+      "opponentShort": "Mariners",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/sea.png",
+      "venue": "Scottsdale Stadium",
       "broadcasts": []
     }
   ],
