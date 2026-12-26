@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:15:52.223Z",
+  "generatedAt": "2026-12-26T17:59:41.397Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,30 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "nfl-primetime-401873109",
-      "teamId": "nfl-primetime",
-      "dateISO": "2026-12-11T01:15Z",
-      "homeShort": "Patriots",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-      "awayShort": "Vikings",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-      "note": "Thursday Night",
-      "venue": "Gillette Stadium",
-      "broadcasts": [
-        "Prime Video"
-      ]
-    },
-    {
-      "id": "gsw-401937114",
-      "teamId": "gsw",
-      "dateISO": "2026-12-11T03:00Z",
-      "isHome": true,
-      "opponentShort": "Nuggets",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-      "venue": "Chase Center",
-      "broadcasts": []
-    },
     {
       "id": "sjs-401892908",
       "teamId": "sjs",
@@ -2256,6 +2232,36 @@
       "opponentShort": "Mariners",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/sea.png",
       "venue": "Scottsdale Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "gsw-401910702",
+      "teamId": "gsw",
+      "dateISO": "2027-03-11T03:00Z",
+      "isHome": false,
+      "opponentShort": "Kings",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+      "venue": "Golden 1 Center",
+      "broadcasts": []
+    },
+    {
+      "id": "atl-401916738",
+      "teamId": "atl",
+      "dateISO": "2027-03-11T18:05Z",
+      "isHome": true,
+      "opponentShort": "Twins",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/min.png",
+      "venue": "CoolToday Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916748",
+      "teamId": "sfg",
+      "dateISO": "2027-03-11T20:10Z",
+      "isHome": false,
+      "opponentShort": "Brewers",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/mil.png",
+      "venue": "American Family Fields of Phoenix",
       "broadcasts": []
     }
   ],
