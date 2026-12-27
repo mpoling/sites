@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:59:41.397Z",
+  "generatedAt": "2026-12-27T18:26:03.296Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,30 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "sjs-401892908",
-      "teamId": "sjs",
-      "dateISO": "2026-12-12T03:00Z",
-      "isHome": true,
-      "opponentShort": "Kings",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
-      "venue": "SAP Center at San Jose",
-      "broadcasts": [
-        "ESPN+",
-        "NBC Sports BA",
-        "ABTV"
-      ]
-    },
-    {
-      "id": "psg-w-401885691",
-      "teamId": "psg-w",
-      "dateISO": "2026-12-12T17:00Z",
-      "isHome": false,
-      "opponentShort": "Toulouse",
-      "opponentLogo": null,
-      "venue": "Stadium Municipal de Toulouse",
-      "broadcasts": []
-    },
     {
       "id": "gsw-401910093",
       "teamId": "gsw",
@@ -795,6 +771,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
       "venue": "Chase Center",
       "broadcasts": [
+        "NBA League Pass",
         "DAZN (YES)"
       ]
     },
@@ -2262,6 +2239,41 @@
       "opponentShort": "Brewers",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/mil.png",
       "venue": "American Family Fields of Phoenix",
+      "broadcasts": []
+    },
+    {
+      "id": "sjs-401893502",
+      "teamId": "sjs",
+      "dateISO": "2027-03-12T01:00Z",
+      "isHome": false,
+      "opponentShort": "Blues",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
+      "venue": "Enterprise Center",
+      "broadcasts": [
+        "NBC Sports BA",
+        "Blues App",
+        "BN+",
+        "ABC32"
+      ]
+    },
+    {
+      "id": "atl-401916750",
+      "teamId": "atl",
+      "dateISO": "2027-03-12T05:00Z",
+      "isHome": false,
+      "opponentShort": "Rays",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/tb.png",
+      "venue": "Charlotte Sports Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916765",
+      "teamId": "sfg",
+      "dateISO": "2027-03-12T20:10Z",
+      "isHome": false,
+      "opponentShort": "Diamondbacks",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/ari.png",
+      "venue": "Salt River Fields at Talking Stick",
       "broadcasts": []
     }
   ],
