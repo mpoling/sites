@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:26:03.296Z",
+  "generatedAt": "2026-12-28T23:18:47.940Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,28 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "gsw-401910093",
-      "teamId": "gsw",
-      "dateISO": "2026-12-13T01:00Z",
-      "isHome": false,
-      "opponentShort": "Cavaliers",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-      "venue": "Rocket Arena",
-      "broadcasts": []
-    },
-    {
-      "id": "sf49-401873120",
-      "teamId": "sf49",
-      "dateISO": "2026-12-13T21:25Z",
-      "isHome": true,
-      "opponentShort": "Rams",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-      "venue": "Levi's Stadium",
-      "broadcasts": [
-        "Fox"
-      ]
-    },
     {
       "id": "juv-401874783",
       "teamId": "juv",
@@ -2274,6 +2252,60 @@
       "opponentShort": "Diamondbacks",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/ari.png",
       "venue": "Salt River Fields at Talking Stick",
+      "broadcasts": []
+    },
+    {
+      "id": "gsw-401910717",
+      "teamId": "gsw",
+      "dateISO": "2027-03-13T03:00Z",
+      "isHome": false,
+      "opponentShort": "Nuggets",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "venue": "Ball Arena",
+      "broadcasts": [
+        "Prime Video"
+      ]
+    },
+    {
+      "id": "bay-fc-401943794",
+      "teamId": "bay-fc",
+      "dateISO": "2027-03-13T03:00Z",
+      "isHome": true,
+      "opponentShort": "Portland",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/15362.png",
+      "venue": "PayPal Park",
+      "broadcasts": [
+        "NWSL+"
+      ]
+    },
+    {
+      "id": "psg-w-401885578",
+      "teamId": "psg-w",
+      "dateISO": "2027-03-13T17:00Z",
+      "isHome": true,
+      "opponentShort": "Marseille",
+      "opponentLogo": "",
+      "venue": "Training Center Paris Saint Germain Terrain 5",
+      "broadcasts": []
+    },
+    {
+      "id": "atl-401916766",
+      "teamId": "atl",
+      "dateISO": "2027-03-13T18:05Z",
+      "isHome": true,
+      "opponentShort": "Orioles",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/bal.png",
+      "venue": "CoolToday Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916781",
+      "teamId": "sfg",
+      "dateISO": "2027-03-13T20:05Z",
+      "isHome": true,
+      "opponentShort": "Padres",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/sd.png",
+      "venue": "Scottsdale Stadium",
       "broadcasts": []
     }
   ],
