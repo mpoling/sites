@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:18:47.940Z",
+  "generatedAt": "2026-12-29T20:43:50.997Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,18 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "juv-401874783",
-      "teamId": "juv",
-      "dateISO": "2026-12-14T19:45Z",
-      "isHome": true,
-      "opponentShort": "Monza",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-      "venue": "Allianz Stadium",
-      "broadcasts": [
-        "Paramount+"
-      ]
-    },
     {
       "id": "gsw-401910110",
       "teamId": "gsw",
@@ -724,6 +712,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png",
       "venue": "SAP Center at San Jose",
       "broadcasts": [
+        "ESPN+",
         "NBC Sports Phil",
         "NBC Sports BA"
       ]
@@ -737,6 +726,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
       "venue": "SAP Center at San Jose",
       "broadcasts": [
+        "ESPN+",
         "NBC Sports BA"
       ]
     },
@@ -800,6 +790,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
       "venue": "SAP Center at San Jose",
       "broadcasts": [
+        "ESPN+",
         "MSGSN",
         "NBC Sports BA"
       ]
@@ -837,6 +828,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
       "venue": "SAP Center at San Jose",
       "broadcasts": [
+        "ESPN+",
         "NBC Sports BA",
         "Prime Video (Local)"
       ]
@@ -860,6 +852,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "venue": "SAP Center at San Jose",
       "broadcasts": [
+        "ESPN+",
         "MNMT2",
         "NBC Sports BA",
         "MNMT"
@@ -884,6 +877,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
       "venue": "SAP Center at San Jose",
       "broadcasts": [
+        "ESPN+",
         "MSG",
         "NBC Sports BA"
       ]
@@ -941,6 +935,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
       "venue": "Rogers Place",
       "broadcasts": [
+        "ESPN+",
         "NBC Sports BA"
       ]
     },
@@ -963,6 +958,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
       "venue": "Scotiabank Saddledome",
       "broadcasts": [
+        "ESPN+",
         "NBC Sports BA"
       ]
     },
@@ -995,6 +991,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png",
       "venue": "Climate Pledge Arena",
       "broadcasts": [
+        "ESPN+",
         "NBC Sports BA",
         "KONG",
         "Prime Video (Local)"
@@ -1031,6 +1028,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/uta.png",
       "venue": "SAP Center at San Jose",
       "broadcasts": [
+        "ESPN+",
         "NBC Sports BA",
         "Utah 16",
         "Mammoth+"
@@ -1090,6 +1088,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
       "venue": "SAP Center at San Jose",
       "broadcasts": [
+        "ESPN+",
         "NBC Sports BA"
       ]
     },
@@ -1152,6 +1151,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png",
       "venue": "SAP Center at San Jose",
       "broadcasts": [
+        "ESPN+",
         "Scripps Sports",
         "NBC Sports BA"
       ]
@@ -1165,6 +1165,7 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
       "venue": "SAP Center at San Jose",
       "broadcasts": [
+        "ESPN+",
         "CHSN",
         "NBC Sports BA"
       ]
@@ -1786,6 +1787,16 @@
       "broadcasts": []
     },
     {
+      "id": "stan-sb-401955827",
+      "teamId": "stan-sb",
+      "dateISO": "2027-02-28T21:30Z",
+      "isHome": true,
+      "opponentShort": "Pacific",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/279.png",
+      "venue": null,
+      "broadcasts": []
+    },
+    {
       "id": "gsw-401910635",
       "teamId": "gsw",
       "dateISO": "2027-03-02T01:30Z",
@@ -2305,6 +2316,75 @@
       "isHome": true,
       "opponentShort": "Padres",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/sd.png",
+      "venue": "Scottsdale Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "sjs-401893521",
+      "teamId": "sjs",
+      "dateISO": "2027-03-14T00:00Z",
+      "isHome": false,
+      "opponentShort": "Blue Jackets",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
+      "venue": "Nationwide Arena",
+      "broadcasts": [
+        "NBC Sports BA",
+        "CBJNHL"
+      ]
+    },
+    {
+      "id": "mia-401932498",
+      "teamId": "mia",
+      "dateISO": "2027-03-14T00:00Z",
+      "isHome": true,
+      "opponentShort": "Red Bull NY",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/190.png",
+      "venue": null,
+      "broadcasts": [
+        "Apple TV"
+      ]
+    },
+    {
+      "id": "sje-401932490",
+      "teamId": "sje",
+      "dateISO": "2027-03-14T03:00Z",
+      "isHome": true,
+      "opponentShort": "Salt Lake",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4771.png",
+      "venue": null,
+      "broadcasts": [
+        "Apple TV"
+      ]
+    },
+    {
+      "id": "atl-401916783",
+      "teamId": "atl",
+      "dateISO": "2027-03-14T17:05Z",
+      "isHome": false,
+      "opponentShort": "Phillies",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/phi.png",
+      "venue": "BayCare Ballpark",
+      "broadcasts": []
+    },
+    {
+      "id": "juv-401874865",
+      "teamId": "juv",
+      "dateISO": "2027-03-14T18:00Z",
+      "isHome": false,
+      "opponentShort": "Lazio",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+      "venue": "Olimpico",
+      "broadcasts": [
+        "Paramount+"
+      ]
+    },
+    {
+      "id": "sfg-401916796",
+      "teamId": "sfg",
+      "dateISO": "2027-03-14T20:05Z",
+      "isHome": true,
+      "opponentShort": "Royals",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/kc.png",
       "venue": "Scottsdale Stadium",
       "broadcasts": []
     }
