@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:43:50.997Z",
+  "generatedAt": "2026-12-30T23:43:28.935Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,45 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "gsw-401910110",
-      "teamId": "gsw",
-      "dateISO": "2026-12-15T01:00Z",
-      "isHome": false,
-      "opponentShort": "Grizzlies",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-      "venue": "FedExForum",
-      "broadcasts": [
-        "DAZN MEM"
-      ]
-    },
-    {
-      "id": "nfl-primetime-401873123",
-      "teamId": "nfl-primetime",
-      "dateISO": "2026-12-15T01:15Z",
-      "homeShort": "Jaguars",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-      "awayShort": "Steelers",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-      "note": "Monday Night",
-      "venue": "EverBank Stadium",
-      "broadcasts": [
-        "ESPN"
-      ]
-    },
-    {
-      "id": "sjs-401892930",
-      "teamId": "sjs",
-      "dateISO": "2026-12-15T03:00Z",
-      "isHome": true,
-      "opponentShort": "Canucks",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
-      "venue": "SAP Center at San Jose",
-      "broadcasts": [
-        "ESPN+",
-        "NBC Sports BA"
-      ]
-    },
     {
       "id": "psg-w-401916966",
       "teamId": "psg-w",
@@ -2387,6 +2348,41 @@
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/kc.png",
       "venue": "Scottsdale Stadium",
       "broadcasts": []
+    },
+    {
+      "id": "gsw-401910733",
+      "teamId": "gsw",
+      "dateISO": "2027-03-15T02:00Z",
+      "isHome": false,
+      "opponentShort": "Lakers",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+      "venue": "crypto.com Arena",
+      "broadcasts": [
+        "NBC"
+      ]
+    },
+    {
+      "id": "atl-401916801",
+      "teamId": "atl",
+      "dateISO": "2027-03-15T17:05Z",
+      "isHome": true,
+      "opponentShort": "Twins",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/min.png",
+      "venue": "CoolToday Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sjs-401893531",
+      "teamId": "sjs",
+      "dateISO": "2027-03-15T23:00Z",
+      "isHome": false,
+      "opponentShort": "Sabres",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
+      "venue": "KeyBank Center",
+      "broadcasts": [
+        "NBC Sports BA",
+        "MSGB"
+      ]
     }
   ],
   "errors": [],
