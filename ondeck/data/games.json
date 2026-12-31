@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:43:28.935Z",
+  "generatedAt": "2026-12-31T20:29:17.226Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,19 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "psg-w-401916966",
-      "teamId": "psg-w",
-      "dateISO": "2026-12-16T20:00Z",
-      "isHome": true,
-      "opponentShort": "Juventus",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20092.png",
-      "venue": "Parc des Princes",
-      "broadcasts": [
-        "ESPN+",
-        "Paramount+"
-      ]
-    },
     {
       "id": "gsw-401910120",
       "teamId": "gsw",
@@ -2383,6 +2370,26 @@
         "NBC Sports BA",
         "MSGB"
       ]
+    },
+    {
+      "id": "sfg-401916809",
+      "teamId": "sfg",
+      "dateISO": "2027-03-16T00:05Z",
+      "isHome": false,
+      "opponentShort": "Rangers",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/tex.png",
+      "venue": "Surprise Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "atl-401916811",
+      "teamId": "atl",
+      "dateISO": "2027-03-16T04:00Z",
+      "isHome": false,
+      "opponentShort": "Rays",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/tb.png",
+      "venue": "Charlotte Sports Park",
+      "broadcasts": []
     }
   ],
   "errors": [],
