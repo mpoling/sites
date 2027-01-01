@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:29:17.226Z",
+  "generatedAt": "2027-01-01T20:48:16.964Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,31 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "gsw-401910120",
-      "teamId": "gsw",
-      "dateISO": "2026-12-17T00:00Z",
-      "isHome": false,
-      "opponentShort": "Pacers",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "venue": "Gainbridge Fieldhouse",
-      "broadcasts": [
-        "DAZN IND"
-      ]
-    },
-    {
-      "id": "sjs-401892945",
-      "teamId": "sjs",
-      "dateISO": "2026-12-17T03:00Z",
-      "isHome": false,
-      "opponentShort": "Golden Knights",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png",
-      "venue": "T-Mobile Arena",
-      "broadcasts": [
-        "TNT",
-        "truTV"
-      ]
-    },
     {
       "id": "sf49-401873124",
       "teamId": "sf49",
@@ -2389,6 +2364,42 @@
       "opponentShort": "Rays",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/tb.png",
       "venue": "Charlotte Sports Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sjs-401893542",
+      "teamId": "sjs",
+      "dateISO": "2027-03-17T00:00Z",
+      "isHome": false,
+      "opponentShort": "Blackhawks",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
+      "venue": "United Center",
+      "broadcasts": [
+        "Disney+",
+        "ESPN+",
+        "Hulu"
+      ]
+    },
+    {
+      "id": "gsw-401910746",
+      "teamId": "gsw",
+      "dateISO": "2027-03-17T02:00Z",
+      "isHome": true,
+      "opponentShort": "Cavaliers",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+      "venue": "Chase Center",
+      "broadcasts": [
+        "DAZN CLE"
+      ]
+    },
+    {
+      "id": "sfg-401916834",
+      "teamId": "sfg",
+      "dateISO": "2027-03-17T20:05Z",
+      "isHome": true,
+      "opponentShort": "Dodgers",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/lad.png",
+      "venue": "Scottsdale Stadium",
       "broadcasts": []
     }
   ],
