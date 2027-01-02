@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:48:16.964Z",
+  "generatedAt": "2027-01-02T18:54:49.333Z",
   "window": {
     "pastDays": 14,
     "futureDays": 75
@@ -343,22 +343,6 @@
     }
   ],
   "games": [
-    {
-      "id": "sf49-401873124",
-      "teamId": "sf49",
-      "dateISO": "2026-12-18T01:15Z",
-      "isHome": false,
-      "opponentShort": "Chargers",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-      "venue": "SoFi Stadium",
-      "broadcasts": [
-        "Prime Video"
-      ],
-      "extraTeamIds": [
-        "nfl-primetime"
-      ],
-      "note": "Thursday Night"
-    },
     {
       "id": "gsw-401910139",
       "teamId": "gsw",
@@ -1372,16 +1356,6 @@
       ]
     },
     {
-      "id": "sfg-401916476",
-      "teamId": "sfg",
-      "dateISO": "2027-02-20T05:00Z",
-      "isHome": false,
-      "opponentShort": "Reds",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/cin.png",
-      "venue": "Goodyear Ballpark",
-      "broadcasts": []
-    },
-    {
       "id": "psg-w-401885582",
       "teamId": "psg-w",
       "dateISO": "2027-02-20T16:00Z",
@@ -1399,6 +1373,16 @@
       "opponentShort": "Yankees",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/nyy.png",
       "venue": "George M. Steinbrenner Field",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916476",
+      "teamId": "sfg",
+      "dateISO": "2027-02-20T20:05Z",
+      "isHome": false,
+      "opponentShort": "Reds",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/cin.png",
+      "venue": "Goodyear Ballpark",
       "broadcasts": []
     },
     {
@@ -1611,7 +1595,7 @@
     {
       "id": "atl-401916570",
       "teamId": "atl",
-      "dateISO": "2027-02-27T05:00Z",
+      "dateISO": "2027-02-27T18:05Z",
       "isHome": false,
       "opponentShort": "Red Sox",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/bos.png",
@@ -1872,16 +1856,6 @@
       "broadcasts": []
     },
     {
-      "id": "sfg-401916664",
-      "teamId": "sfg",
-      "dateISO": "2027-03-05T05:00Z",
-      "isHome": false,
-      "opponentShort": "Guardians",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/cle.png",
-      "venue": "Goodyear Ballpark",
-      "broadcasts": []
-    },
-    {
       "id": "atl-401916650",
       "teamId": "atl",
       "dateISO": "2027-03-05T18:10Z",
@@ -1889,6 +1863,16 @@
       "opponentShort": "Mets",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/nym.png",
       "venue": "Clover Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916664",
+      "teamId": "sfg",
+      "dateISO": "2027-03-05T20:05Z",
+      "isHome": false,
+      "opponentShort": "Guardians",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/cle.png",
+      "venue": "Goodyear Ballpark",
       "broadcasts": []
     },
     {
@@ -2106,7 +2090,7 @@
     {
       "id": "atl-401916724",
       "teamId": "atl",
-      "dateISO": "2027-03-10T05:00Z",
+      "dateISO": "2027-03-10T18:05Z",
       "isHome": false,
       "opponentShort": "Red Sox",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/bos.png",
@@ -2171,7 +2155,7 @@
     {
       "id": "atl-401916750",
       "teamId": "atl",
-      "dateISO": "2027-03-12T05:00Z",
+      "dateISO": "2027-03-12T18:05Z",
       "isHome": false,
       "opponentShort": "Rays",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/tb.png",
@@ -2359,7 +2343,7 @@
     {
       "id": "atl-401916811",
       "teamId": "atl",
-      "dateISO": "2027-03-16T04:00Z",
+      "dateISO": "2027-03-16T17:05Z",
       "isHome": false,
       "opponentShort": "Rays",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/tb.png",
@@ -2400,6 +2384,50 @@
       "opponentShort": "Dodgers",
       "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/lad.png",
       "venue": "Scottsdale Stadium",
+      "broadcasts": []
+    },
+    {
+      "id": "gsw-401910754",
+      "teamId": "gsw",
+      "dateISO": "2027-03-18T02:00Z",
+      "isHome": true,
+      "opponentShort": "Grizzlies",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+      "venue": "Chase Center",
+      "broadcasts": [
+        "DAZN MEM"
+      ]
+    },
+    {
+      "id": "sje-401932486",
+      "teamId": "sje",
+      "dateISO": "2027-03-18T02:00Z",
+      "isHome": true,
+      "opponentShort": "Minnesota",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17362.png",
+      "venue": null,
+      "broadcasts": [
+        "Apple TV"
+      ]
+    },
+    {
+      "id": "atl-401916840",
+      "teamId": "atl",
+      "dateISO": "2027-03-18T17:05Z",
+      "isHome": true,
+      "opponentShort": "Phillies",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/phi.png",
+      "venue": "CoolToday Park",
+      "broadcasts": []
+    },
+    {
+      "id": "sfg-401916850",
+      "teamId": "sfg",
+      "dateISO": "2027-03-18T20:05Z",
+      "isHome": false,
+      "opponentShort": "White Sox",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/chw.png",
+      "venue": "Camelback Ranch - Glendale",
       "broadcasts": []
     }
   ],
